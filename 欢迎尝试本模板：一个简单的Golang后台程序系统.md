@@ -1,6 +1,4 @@
-# 欢迎使用[BackendServerTemplate](https://github.com/SongZihuan/BackendServerTemplate)作为您即将开发的程序模板
-
-## 介绍
+# 介绍
 
 本程序内置多个模块：
 
@@ -13,5 +11,5 @@
 7. 多任务系统（多协程运行）或单任务系统，整个任务系统框架具备优雅推出机制。
 8. 服务注册、启动、关闭、重启、删除。主要用于`Windows`的服务管理，不过`Linux`也能使用。
 
-## 协议
+# 协议
 本项目以`MIT LICENSE`开源协议发布，欢迎大家使用。
